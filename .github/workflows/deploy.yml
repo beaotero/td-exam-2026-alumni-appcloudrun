@@ -36,11 +36,11 @@ jobs:
         SERVICE_NAME: python-appcloudrun
         REGION: us-central1
       run: |
-        gcloud run deploy $SERVICE_NAME \                                                              
+        gcloud run deploy $SERVICE_NAME \
               --image=$IMAGE_NAME:latest \
-              --region=$REGION \                                                                         
+              --region=$REGION \
               --platform=managed \
-              --allow-unauthenticated \                                                                  
+              --allow-unauthenticated \
               --port=8080 \
               --set-env-vars VERSION=2.0 \
               --memory 256Mi
